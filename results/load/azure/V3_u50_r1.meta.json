@@ -1,0 +1,12 @@
+{
+  "start_epoch": 1797706482.8613963,
+  "host": "https://rbac-yaren.spaincentral.cloudapp.azure.com",
+  "api_version": "V3",
+  "expected_version": "V3",
+  "users": 50,
+  "wait_min": 0.5,
+  "wait_max": 1.5,
+  "warmup_s": 30.0,
+  "duration_s": 180.0,
+  "run": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "start_epoch": 1797692930.5913763,
+  "host": "https://localhost",
+  "api_version": "V2",
+  "expected_version": "V2",
+  "users": 50,
+  "wait_min": 0.5,
+  "wait_max": 1.5,
+  "warmup_s": 15.0,
+  "duration_s": 60.0,
+  "run": "1"
+}

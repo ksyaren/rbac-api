@@ -1,0 +1,6 @@
+.env
+nginx/certs/*.pem
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

@@ -1,0 +1,27 @@
+{
+  "host": "https://rbac-yaren.spaincentral.cloudapp.azure.com",
+  "remote": "azureuser@rbac-yaren.spaincentral.cloudapp.azure.com",
+  "remote_dir": "~/rbac-api",
+  "ssh_opts": "",
+  "label": "azure",
+  "versions": [
+    "V0",
+    "V1",
+    "V2",
+    "V3"
+  ],
+  "users": [
+    10,
+    50,
+    100
+  ],
+  "runs": 3,
+  "duration": 180,
+  "warmup": 30,
+  "spawn_seconds": 10,
+  "wait_min": 0.5,
+  "wait_max": 1.5,
+  "tls_verify": false,
+  "pilot": false,
+  "overwrite": false
+}

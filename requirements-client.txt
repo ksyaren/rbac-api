@@ -1,0 +1,10 @@
+# Laptop side: load tests, security tests, revocation test, analysis.
+#   python -m venv .venv && .venv\Scripts\activate  (Windows)   |   source .venv/bin/activate  (Linux/macOS)
+#   pip install -r requirements-client.txt
+locust==2.48.0
+httpx==0.29.0
+PyJWT==2.15.1
+pytest==9.2.0
+pandas==3.1.2
+matplotlib==3.11.2
+numpy

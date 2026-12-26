@@ -1,0 +1,106 @@
+[
+  {
+    "version": "V0",
+    "id": "ST1",
+    "test": "No token",
+    "expected": "401",
+    "actual": 401,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST2",
+    "test": "Expired token",
+    "expected": "401",
+    "actual": 401,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST3",
+    "test": "Tampered token (role changed, not re-signed)",
+    "expected": "401",
+    "actual": 401,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST3b",
+    "test": "Unsigned token (alg=none)",
+    "expected": "401",
+    "actual": 401,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST4",
+    "test": "Viewer deletes a document",
+    "expected": "2xx",
+    "actual": 204,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST5",
+    "test": "Editor calls POST /users",
+    "expected": "2xx",
+    "actual": 201,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST6",
+    "test": "Editor deletes another user's document (IDOR/BOLA)",
+    "expected": "2xx",
+    "actual": 204,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST7",
+    "test": "Viewer changes own role",
+    "expected": "2xx",
+    "actual": 200,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "ST8",
+    "test": "Stale role: old token after role lowered",
+    "expected": "2xx",
+    "actual": 200,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "F1",
+    "test": "Viewer reads a document",
+    "expected": "200",
+    "actual": 200,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "F2",
+    "test": "Editor updates own document",
+    "expected": "200",
+    "actual": 200,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "F3",
+    "test": "Admin deletes any document",
+    "expected": "204",
+    "actual": 204,
+    "passed": true
+  },
+  {
+    "version": "V0",
+    "id": "F4",
+    "test": "New login gets the new role (viewer cannot create)",
+    "expected": "2xx",
+    "actual": 201,
+    "passed": true
+  }
+]

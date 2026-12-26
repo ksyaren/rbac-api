@@ -1,0 +1,26 @@
+{
+  "host": "https://localhost",
+  "remote": null,
+  "remote_dir": "~/rbac-api",
+  "ssh_opts": "",
+  "label": "pilot",
+  "versions": [
+    "V0",
+    "V1",
+    "V2",
+    "V3"
+  ],
+  "users": [
+    10,
+    50
+  ],
+  "runs": 1,
+  "duration": 60,
+  "warmup": 15,
+  "spawn_seconds": 10,
+  "wait_min": 0.5,
+  "wait_max": 1.5,
+  "tls_verify": false,
+  "pilot": true,
+  "overwrite": false
+}
